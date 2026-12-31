@@ -1,4 +1,4 @@
-<img src="./assets/banner.jpg" alt="Kandinsky3D Banner" width="320">
+<img src="./assets/banner.jpg" alt="Kandinsky3D Banner" width="420">
 
 # 🎨 Kandinsky3D Google Colab + Gradio UI
 
