@@ -1,3 +1,5 @@
+![Kandinsky3D Banner](./assets/banner.jpg)
+
 # 🎨 Kandinsky3D Google Colab + Gradio UI
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/poomshift/Kandinsky3D-Colab/blob/main/Kandinsky3D_Colab_UI.ipynb)
